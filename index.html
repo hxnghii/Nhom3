@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xóm nhỏ Sài Gòn năm ấy – Mô hình tái hiện tác phẩm</title>
+<meta name="description" content="Mô hình tái hiện tác phẩm “Chú chiếu bóng, nhà ảo thuật, tay đánh bài và tụi con nít xóm nhỏ Sài Gòn năm ấy” của nhà văn Lê Văn Nghĩa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Màn rèm mở đầu -->
+<div id="curtain" aria-hidden="false">
+  <div class="curtain-half left"></div>
+  <div class="curtain-half right"></div>
+  <div class="curtain-center">
+    <p class="curtain-small">Sài Gòn · xóm Ba-ra-dô</p>
+    <h1 class="curtain-title">Hé rèm<br>xem ký ức</h1>
+    <button id="openCurtain" class="btn gold">Bắt đầu buổi chiếu ▶</button>
+  </div>
+</div>
+
+<header id="nav">
+  <a href="#top" class="brand">🎞️ <span>Xóm nhỏ Sài Gòn</span></a>
+  <button id="menuBtn" aria-label="Mở menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#tac-pham">Về tác phẩm</a>
+    <a href="#qua-trinh">Quá trình làm</a>
+    <a href="#mo-hinh">Ảnh mô hình</a>
+    <a href="#thong-so">Thông số</a>
+    <a href="#lien-ket">Liên kết</a>
+  </nav>
+  <div id="progress"></div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner reveal">
+      <p class="eyebrow">Tái hiện tác phẩm văn học · Thành phố Hồ Chí Minh</p>
+      <h2 class="hero-title">Chú chiếu bóng, nhà ảo thuật, tay đánh bài<br><em>và tụi con nít xóm nhỏ Sài Gòn năm ấy</em></h2>
+      <p class="hero-sub">Một sân khấu thu nhỏ đặt trong khung tranh – nơi ký ức tuổi thơ được hé màn lần nữa.</p>
+      <div class="hero-actions">
+        <a href="#mo-hinh" class="btn gold">Xem mô hình</a>
+        <a href="#tac-pham" class="btn ghost">Về tác phẩm</a>
+      </div>
+      <p class="team">Nhóm Mô Hình · Lớp 12A17 · THPT Lương Văn Can<br><em>“We trust the process”</em></p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">cuộn xuống ↓</div>
+  </section>
+
+  <!-- 1. VỀ TÁC PHẨM -->
+  <section id="tac-pham" class="section">
+    <div class="wrap">
+      <p class="eyebrow reveal">Phần 1</p>
+      <h2 class="reveal">Về tác phẩm</h2>
+
+      <div class="grid-2 reveal">
+        <article class="card book">
+          <h3>📖 Tác phẩm</h3>
+          <ul class="facts">
+            <li><b>Thể loại</b><span>Truyện dài viết cho thiếu nhi</span></li>
+            <li><b>Nhà xuất bản</b><span>NXB Trẻ, năm 2014</span></li>
+            <li><b>Độ dày</b><span>320 trang, đã tái bản nhiều lần</span></li>
+            <li><b>Bối cảnh</b><span>Xóm Ba-ra-dô, khu vực quận 6, Sài Gòn</span></li>
+            <li><b>Giọng văn</b><span>Nam Bộ, dí dỏm, thân thương</span></li>
+          </ul>
+        </article>
+        <article class="card author">
+          <h3>✍️ Tác giả Lê Văn Nghĩa</h3>
+          <p>Nhà văn quen thuộc với đề tài <b>Sài Gòn xưa</b> và ký ức tuổi thơ, nổi tiếng với giọng văn hài hước đậm chất Nam Bộ.</p>
+          <p class="small">Các tác phẩm khác: <i>Tụi lớp Nhứt trường Bình Tây, cây bút máy và con chó nhỏ</i>; <i>Mùa hè Petrus</i>.</p>
+        </article>
+      </div>
+
+      <blockquote class="reveal">Tên sách rất dài, nhưng cái hay là: tên sách đã kể gần hết nội dung – có chú chiếu bóng, có nhà ảo thuật, có tay đánh bài, và có một đám con nít xóm nhỏ ngồi xem, học theo và lớn lên giữa những nhân vật đó.</blockquote>
+
+      <h3 class="sub reveal">Ba “nhân vật đường phố”</h3>
+      <div class="grid-3">
+        <article class="card char reveal">
+          <div class="icon">🎬</div>
+          <h4>Chú chiếu bóng</h4>
+          <p><b>Chú Hai Ngon</b> chở chiếc xe chiếu bóng thùng đi khắp các xóm – rạp phim duy nhất của tụi nhỏ. Chú hay nhắc câu “dẫu hèn cũng thể” như một phương châm sống.</p>
+        </article>
+        <article class="card char reveal">
+          <div class="icon">🎩</div>
+          <h4>Nhà ảo thuật</h4>
+          <p><b>Thầy Khổng Có</b> vừa biểu diễn ảo thuật vừa bán thuốc dạo, và dạy thằng Ti những bài học làm người bằng lời của thánh hiền.</p>
+        </article>
+        <article class="card char reveal">
+          <div class="icon">🃏</div>
+          <h4>Tay đánh bài</h4>
+          <p>Người trốn quân dịch, sống nhờ vợ con. Qua nhân vật này, tụi nhỏ nhìn thấy một mảng đời khó khăn và nhiều bất trắc của người lớn.</p>
+        </article>
+      </div>
+
+      <h3 class="sub reveal">Tụi con nít xóm nhỏ</h3>
+      <div class="kids reveal">
+        <span>Thằng Minh</span><span>Thằng Ti</span><span>Thằng Chim</span><span>Thằng Cảnh</span><span>Con Hồng</span>
+      </div>
+      <p class="center reveal">Nhà đứa nào cũng nghèo, nhưng đứa nào cũng đủ trò nghịch ngợm và đủ thứ tò mò về thế giới người lớn.</p>
+
+      <h3 class="sub reveal">Diễn biến</h3>
+      <ol class="story reveal">
+        <li><b>Mê chiếu bóng.</b> Dù xe chiếu bóng cũ, chạy bằng ắc-quy yếu, đang chiếu nửa chừng thì tắt ngúm và chú phải trả tiền lại, tụi nhỏ vẫn ngày ngày chờ chú.</li>
+        <li><b>Cuộc đời đẩy đi xa.</b> Chú Hai Ngon phải trốn về Bạc Liêu, thầy Khổng Có bán nhà, dẫn con đi tìm vợ.</li>
+        <li><b>Bất ngờ cuối truyện.</b> Ở những chương cuối, hai người lại xuất hiện trên truyền hình – tụi nhỏ và cả người đọc vừa bất ngờ vừa vui.</li>
+      </ol>
+
+      <h3 class="sub reveal">Điều tác phẩm muốn nói</h3>
+      <div class="grid-3">
+        <div class="card msg reveal"><span>🤝</span><p>Tình bạn và tình thương đùm bọc của những đứa trẻ nghèo dành cho nhau.</p></div>
+        <div class="card msg reveal"><span>🌱</span><p>Bài học làm người đến từ những con người bình dị ngoài đường phố, không phải từ sách vở.</p></div>
+        <div class="card msg reveal"><span>🏮</span><p>Ký ức và nếp sống người Sài Gòn xưa: nghề nghiệp, thú vui, lời ăn tiếng nói. Nhà văn Nguyễn Nhật Ánh nhận xét đọc truyện này như đọc tác phẩm của một nhà phong tục học.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. QUÁ TRÌNH LÀM -->
+  <section id="qua-trinh" class="section dark">
+    <div class="wrap">
+      <p class="eyebrow reveal">Phần 2</p>
+      <h2 class="reveal">Quá trình làm mô hình</h2>
+      <p class="lead reveal">Bấm vào ảnh để xem lớn, vuốt hoặc dùng phím ← → để chuyển ảnh.</p>
+      <div id="timeline" class="timeline"></div>
+    </div>
+  </section>
+
+  <!-- 3. ẢNH MÔ HÌNH -->
+  <section id="mo-hinh" class="section">
+    <div class="wrap">
+      <p class="eyebrow reveal">Phần 3</p>
+      <h2 class="reveal">Hình ảnh mô hình</h2>
+      <p class="lead reveal">Một sân khấu thu nhỏ trong khung tranh, có rèm nhung hai bên, để người xem như đang hé màn nhìn vào ký ức.</p>
+
+      <div class="viewer reveal">
+        <button class="nav-btn prev" id="vPrev" aria-label="Ảnh trước">‹</button>
+        <div class="stage" id="vStage"></div>
+        <button class="nav-btn next" id="vNext" aria-label="Ảnh sau">›</button>
+      </div>
+      <div class="viewer-caption" id="vCaption"></div>
+      <div class="thumbs" id="vThumbs"></div>
+
+      <h3 class="sub reveal">Đi từng khu vực của mô hình</h3>
+      <div class="zones" id="zones"></div>
+
+      <div class="howto card reveal">
+        <h4>👀 Cách xem mô hình</h4>
+        <p>Nhìn từ trên xuống dưới: bắt đầu từ <b>màn ảnh chiếu bóng</b>, xuống <b>hộp máy chiếu</b>, rồi tới <b>tụi con nít và xóm nhỏ</b> – cũng là cách cuốn sách kể: từ những món vui của người lớn đến thế giới nhìn của trẻ con. <span class="fill">(Cách bật đèn, xoay tay quay: ……………)</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THÔNG SỐ -->
+  <section id="thong-so" class="section paper">
+    <div class="wrap">
+      <p class="eyebrow reveal">Hồ sơ mô hình</p>
+      <h2 class="reveal">Thông số, vật liệu &amp; thành viên</h2>
+      <div class="grid-2">
+        <div class="card reveal"><h3>📐 Thông số chung</h3><dl id="specs"></dl></div>
+        <div class="card reveal"><h3>🧱 Vật liệu &amp; kỹ thuật</h3><dl id="materials"></dl></div>
+      </div>
+      <h3 class="sub reveal">Thành viên nhóm</h3>
+      <div class="team-grid" id="team"></div>
+    </div>
+  </section>
+
+  <!-- LIÊN KẾT -->
+  <section id="lien-ket" class="section dark">
+    <div class="wrap">
+      <p class="eyebrow reveal">Kết nối</p>
+      <h2 class="reveal">Liên kết</h2>
+      <div class="links" id="links"></div>
+
+      <div class="closing reveal">
+        <h3>Lời kết</h3>
+        <p>Văn học viết về Thành phố Hồ Chí Minh không chỉ nằm ở những tên đường, tên chợ, mà còn nằm trong những xóm nhỏ, những con người giản dị và tiếng cười tuổi thơ. Dù nghèo, dù hèn, dù đời có đẩy ta đi xa, <b>tình bạn và lòng tử tế vẫn là thứ ở lại.</b></p>
+        <p class="fill">Điều nhóm học được: …………… · Khó khăn lớn nhất: ……………</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>🎞️ Mô hình tái hiện tác phẩm của Lê Văn Nghĩa · Nhóm Mô Hình · 12A17 · THPT Lương Văn Can · Cảm ơn thầy cô và các bạn đã xem!</p>
+</footer>
+
+<button id="toTop" aria-label="Lên đầu trang">↑</button>
+
+<!-- Lightbox -->
+<div id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Đóng">✕</button>
+  <button class="nav-btn prev" id="lbPrev" aria-label="Ảnh trước">‹</button>
+  <figure>
+    <div id="lbImg"></div>
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="nav-btn next" id="lbNext" aria-label="Ảnh sau">›</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
