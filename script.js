@@ -38,16 +38,16 @@ const ZONES = [
 // Thông số (điền số thật vào chỗ ……)
 const SPECS = [
   ["Kích thước (dài × rộng × cao)", "khoảng 60 × 50 × 52 cm"],
-  ["Cân nặng", "…… kg"],
-  ["Tỉ lệ nhân vật", "1 : ……"], ["Số nhân vật", "…… nhân vật"],
-  ["Thời gian hoàn thành", "…… ngày"], ["Kinh phí", "khoảng …… đồng"],
-  ["Thời lượng thuyết trình", "5 phút"]
+  ["Cân nặng", "0.5 kg"],
+  ["Tỉ lệ nhân vật", "1 : 1:100"], ["Số nhân vật trang trí", "15 nhân vật"],
+  ["Thời gian hoàn thành", "20 ngày"], ["Kinh phí", "khoảng 252.000 VND"],
+  ["Thời lượng thuyết trình", "khoảng 5 phút"]
 ];
 const MATERIALS = [
   ["Vật liệu tái chế", "Bìa carton, giấy vụn, que gỗ tái sử dụng"],
   ["Cơ chế", "Trục xoay, mô-tơ"],
   ["Hiệu ứng ánh sáng", "Ánh sáng vàng ấm + màn chiếu xuyên sáng tạo bóng nhân vật"],
-  ["Rèm nhung & dây tua", "……"], ["Hệ thống đèn", "……"], ["Nguồn điện", "……"]
+  ["Vật liệu trang trí", "Rèm nhung & Dây tua"], ["Hệ thống đèn", "đèn led chạy bằng pin tiểu"], ["Nguồn điện", "từ pin"]
 ];
 
 // Thành viên nhóm (theo bảng phân công ngày 23/11/2026)
@@ -64,8 +64,8 @@ const TEAM = [
 // Liên kết (đổi href cho đúng)
 const LINKS = [
   { em: "📁", title: "Hồ sơ học tập nhóm", desc: "Thư mục tài liệu trên Google Drive", href: "https://drive.google.com/drive/folders/1LvduLUVuaUmuiPM1RyWjVcnfR2mFABb-" },
-  { em: "📚", title: "Mua / đọc sách", desc: "Trang sách của NXB Trẻ", href: "#" },
-  { em: "🎬", title: "Video giới thiệu", desc: "Clip thuyết trình / quay mô hình", href: "#" },
+  { em: "📚", title: "Mua / đọc sách", desc: "Trang sách của NXB Trẻ", href: "https://vietmessenger.com/books/?title=chu%20chieu%20bong%20nha%20ao%20thuat%20tay%20danh%20bai%20va%20tui%20con%20nit%20xom%20nho%20saigon%20nam%20ay" },
+  { em: "🎬", title: "Video giới thiệu", desc: "Clip thuyết trình / quay mô hình", href: "https://drive.google.com/drive/u/0/folders/1yg1n2huJQmewQ_7RhnSrsdvzT2wDEHTl" },
   { em: "💬", title: "Fanpage / Facebook nhóm", desc: "Theo dõi nhóm", href: "#" }
 ];
 
